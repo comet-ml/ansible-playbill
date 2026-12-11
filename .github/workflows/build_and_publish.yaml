@@ -40,8 +40,8 @@ jobs:
             VERSION: ${{ inputs.version }}
           run: |
             set -x
-            git config --local user.email "github-actions@comet.com"
-            git config --local user.name "github-actions"
+            git config --local user.email "343190037+comet-ci-bot[bot]@users.noreply.github.com"
+            git config --local user.name "comet-ci"
             git tag "${VERSION}"
             git push --no-verify origin "${VERSION}"
                 
